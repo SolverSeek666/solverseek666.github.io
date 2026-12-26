@@ -22,3 +22,7 @@ a {
   text-align: center;
   text-shadow: 0 0 5px #fff;
 }
+
+.glow {
+  text-shadow: 0 0 5px #fff;
+}
