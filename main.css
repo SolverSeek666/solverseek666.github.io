@@ -20,13 +20,13 @@ a {
   margin: 20px;
   font-size: 48px;
   text-align: center;
-  text-shadow: 0 0 5px #fff;
+  text-shadow: 0 0 10px #fff;
 }
 
 .text-glow {
   text-shadow: 0 0 5px #fff;
 }
 
-.box-glow {
-  box-shadow: 0 0 5px #fff;
+.hr-glow {
+  box-shadow: 0 0 10px #fff;
 }
