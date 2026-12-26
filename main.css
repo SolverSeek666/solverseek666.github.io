@@ -23,6 +23,10 @@ a {
   text-shadow: 0 0 5px #fff;
 }
 
-.glow {
+.text-glow {
   text-shadow: 0 0 5px #fff;
+}
+
+.box-glow {
+  box-shadow: 0 0 5px #fff;
 }
